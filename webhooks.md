@@ -2,7 +2,7 @@
 
 ### Reshuffling current workflow
 
-The current cockpit-tests would split into cockpit-tasks and a new cockpit-tests.
+The current cockpit-tests would be renamedt to cockpit-tasks.
 
 #### cockpit-tasks:
 
@@ -18,11 +18,11 @@ Has tests-scan functionality, can refill queue on demand or startup.
 
 tests-scan would need to be altered so it no longer writes tests-invoke commands.
 
-#### cockpit-tests:
+#### running tests:
 
 Dequeues messages.
 
-Contains tests-invoke, which now would be a consumer of the distributed queue.
+Separate pod which contains tests-invoke, which now would be a consumer of the distributed queue.
 
 In case of NSQ keeps message alive.
 
